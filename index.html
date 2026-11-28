@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Let's Learn English!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<span class="deco d1">⭐</span><span class="deco d2">☁️</span><span class="deco d3">✨</span><span class="deco d4">☁️</span><span class="deco d5">🌈</span>
+
+<header class="hero">
+  <h1>Let's Learn English!</h1>
+  <p class="subtitle">Learn new words with pictures and sounds!</p>
+  <p class="welcome" id="welcome">Hello, friend! 👋 Tap a picture to hear the word!</p>
+  <div class="tools">
+    <input id="search" type="search" placeholder="🔍 Find a word..." aria-label="Search words" autocomplete="off">
+    <button id="randomBtn" class="btn-random" type="button">🎲 Random Word</button>
+  </div>
+  <nav id="nav" class="nav" aria-label="Categories"></nav>
+</header>
+
+<main id="content"></main>
+<p id="empty" class="empty" hidden>No words found. Try another word! 🔎</p>
+
+<div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalWord">
+  <div class="modal-box">
+    <button id="closeBtn" class="close" type="button" aria-label="Close">✕</button>
+    <div id="modalPic" class="modal-pic"></div>
+    <h2 id="modalWord"></h2>
+    <button id="listenBtn" class="listen" type="button"><span class="icon">🔊</span> LISTEN</button>
+  </div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
