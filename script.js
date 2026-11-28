@@ -150,6 +150,13 @@ function closeModal() {
   els.listen.classList.remove('speaking');
   if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
 }
+function openModal2(item) {
+  current = item;
+  els.pic.textContent = ''; els.pic.appendChild(makePic(item));
+  els.box.style.setProperty('--c', catOf(item.category).color);
+  els.modal.classList.add('open'); els.modal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';                     
+}
 
 /* ========== EVENTS ========== */
 els.content.addEventListener('click', e => {
@@ -168,6 +175,7 @@ document.addEventListener('keydown', e => {
 });
 els.search.addEventListener('input', () => { query = els.search.value.trim().toLowerCase(); renderCards(); });
 $('randomBtn').addEventListener('click', () => openModal(WORDS[Math.floor(Math.random() * WORDS.length)]));
+$('randomBtnPic').addEventListener('click', () => openModal2(WORDS[Math.floor(Math.random() * WORDS.length)]));
 
 const HELLOS = ['Hello, friend! 👋 Tap a picture to hear the word!', 'Hi there! 🌟 Ready to learn new words?',
   'Welcome! 🎉 Let’s play with words!', 'Yay! 🦄 You are a super learner!'];
