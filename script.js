@@ -11,7 +11,7 @@ const CATEGORIES = [
 // [name, emoji (shown if the photo is missing), optional extras]
 const RAW = {
   animals: [['Zebra','🦓'],['Giraffe','🦒'],['Leopard','🐆'],['Snake','🐍'],['Cat','🐱'],['Frog','🐸'],
-    ['Duck','🦆'],['Mouse','🐭'],['Fish','🐟'],['Starfish','𓇼 ',{ file: 'starfish.svg' }],['Clown Fish','🐠'],['Butterfly','🦋']],
+    ['Duck','🦆'],['Mouse','🐭'],['Fish','🐟'],['Starfish','⭐',{ file: 'starfish.svg' }],['Clown Fish','🐠'],['Butterfly','🦋']],
   colors: [['Red','',{hex:'#ef4444'}],['Blue','',{hex:'#3b82f6'}],['Yellow','',{hex:'#facc15'}],['Green','',{hex:'#22c55e'}],
     ['Orange','',{hex:'#fb923c'}],['Purple','',{hex:'#a855f7'}],['Pink','',{hex:'#f9a8d4'}],['Black','',{hex:'#1f2937'}],
     ['White','',{hex:'#ffffff'}],['Brown','',{hex:'#92400e'}],['Grey','',{hex:'#9ca3af'}],
@@ -21,8 +21,8 @@ const RAW = {
     ['Pineapple','🍍'],['Mango','🥭'],['Pear','🍐'],['Peach','🍑'],['Cherry','🍒'],['Lemon','🍋'],['Kiwi','🥝'],['Coconut','🥥']],
   vegetables: [['Carrot','🥕'],['Potato','🥔'],['Tomato','🍅'],['Onion','🧅'],['Cucumber','🥒'],['Lettuce','🥬'],
     ['Broccoli','🥦'],['Cauliflower','🥦',{ filter: 'grayscale(1) brightness(1.7)' }],
-    ['Cabbage','🥬',{ filter: 'hue-rotate(-25deg) saturate(.7)' }],['Eggplant','🍆'],['Pepper','🫑'],
-    ['Pumpkin','🎃'],['Corn','🌽'],['Garlic','🧄'],['Peas','🫛']]
+    ['Cabbage','🥬',{ filter: 'hue-rotate(-25deg) saturate(.7)' }],['Eggplant','🍆'],
+    ['Pumpkin','🎃'],['Corn','🌽'],['Garlic','🧄'],]
 };
 
 // Build the final list: { id, name, category, image, emoji, hex?, filter? }
